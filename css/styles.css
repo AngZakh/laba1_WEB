@@ -1,0 +1,636 @@
+/* Подключение шрифтов */
+@font-face {
+  font-family: "ManropeBold";
+  src: url(../fonts/Manrope-Bold.ttf);
+}
+
+@font-face {
+  font-family: "Manrope";
+  src: url(../fonts/Manrope-Regular.ttf);
+}
+
+@font-face {
+  font-family: "ManropeLight";
+  src: url(../fonts/Manrope-Light.ttf);
+}
+
+@font-face {
+  font-family: "ManropeMedium";
+  src: url(../fonts/Manrope-Medium.ttf);
+}
+
+/* Сброс базовых стилей */
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Manrope", sans-serif;
+  outline: none;
+}
+
+/* Общие стили для всего приложения */
+
+body {
+  background: #040C18;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 0 2rem;
+}
+
+a {
+  color: #fff;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+a,
+button {
+  cursor: pointer;
+  transition: all 0.3s ease-out;
+  -webkit-transition: all 0.3s ease-out;
+  -moz-transition: all 0.3s ease-out;
+  -ms-transition: all 0.3s ease-out;
+  -o-transition: all 0.3s ease-out;
+}
+
+a:hover,
+button:hover {
+  transition: all 0.3s ease-out;
+  -webkit-transition: all 0.3s ease-out;
+  -moz-transition: all 0.3s ease-out;
+  -ms-transition: all 0.3s ease-out;
+  -o-transition: all 0.3s ease-out;
+}
+
+button:hover {
+  background-color: #ae67fa;
+}
+
+ul li {
+  list-style-type: none;
+}
+
+h1 {
+  font-size: 60px;
+  color: #ae67fa;
+}
+
+h2 {
+  font-size: 34px;
+}
+
+h1,
+h2 {
+  font-family: "ManropeBold", sans-serif;
+  background: linear-gradient(90deg, #ae67fa 1.84%, #f49867 102.67%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+h3 {
+  font-family: "ManropeBold", sans-serif;
+  color: #fff;
+  font-size: 24px;
+}
+
+p {
+  font-size: 16px;
+  color: #fff;
+}
+
+.btn {
+  display: flex;
+  padding: 1rem 2rem;
+  background-color: transparent;
+  color: #fff;
+  border: none;
+  font-size: 16px;
+  border-radius: 5px;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  -ms-border-radius: 5px;
+  -o-border-radius: 5px;
+}
+
+.primary-btn {
+  background-color: #ff4820;
+}
+
+.section {
+  max-width: 1169px;
+  width: 100%;
+}
+
+.lined_header {
+  background: url("../assets/img/gradient_line.svg") no-repeat 0 0 transparent;
+  padding: 1rem 0;
+}
+
+/* Стили для Шапки */
+
+.header {
+  display: flex;
+  max-width: 1169px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 2rem 0;
+  position: fixed;
+  justify-content: space-between;
+  align-items: center;
+  background: #040C18;
+}
+
+.header .header-logo {
+  width: 162px;
+}
+
+.header .header__menu .menu {
+  display: flex;
+  column-gap: 2rem;
+}
+
+.header .header__menu .menu .menu__item a {
+  color: #fff;
+  border-bottom: 1px solid transparent;
+}
+
+.header .header__menu .menu .menu__item:hover a {
+  border-bottom-color: #fff;
+}
+
+.header .header__menu .menu .menu__item.active a {
+  color: #f49867;
+  border-bottom-color: #f49867;
+}
+
+.header .cta_buttons {
+  display: flex;
+  column-gap: 1rem;
+}
+
+/* Стили для первого экрана (Хиро секция) */
+
+.hero_section {
+  display: flex;
+  justify-content: space-between;
+  column-gap: 1rem;
+  min-height: 60vh;
+  margin: 14rem 0 3rem;
+}
+
+.hero_section .hero_section__left {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  row-gap: 3rem;
+  width: 75%;
+}
+
+.hero_section .hero_section__left .left__description {
+  color: #81afdd;
+}
+
+.hero_section .hero_section__left .left__cta_buttons {
+  display: flex;
+  width: 100%;
+}
+
+.hero_section .hero_section__left .left__cta_buttons input[type="text"] {
+  min-width: 250px;
+  width: 70%;
+  padding: 8px 32px;
+  border-radius: 4px 0 0 4px;
+  border: 1px solid #052d56;
+  border-bottom: none;
+  background-color: #052d56;
+}
+
+.hero_section .hero_section__left .left__cta_buttons .btn {
+  border-radius: 0 4px 4px 0;
+}
+
+.hero_section .hero_section__right {
+  height: 100%;
+}
+
+.hero_section .hero_section__right img {
+  width: 100%;
+}
+
+/* Секция брендов */
+
+.brands_section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 0 6rem 0;
+  column-gap: 3rem;
+}
+
+/* Что такое Chat GPT */
+
+.what_is_chatgpt_section {
+  display: flex;
+  flex-direction: column;
+  padding: 3rem;
+  margin: 6rem 0;
+  row-gap: 7rem;
+  background: url(../assets/img/what_is_gpt_3_bg.svg) no-repeat 0 0 / cover;
+}
+
+.what_is_chatgpt_section .what_is_chatgpt_section__top {
+  display: flex;
+}
+
+.what_is_chatgpt_section .what_is_chatgpt_section__top .top__header {
+  flex: 30%;
+}
+
+.what_is_chatgpt_section .what_is_chatgpt_section__top .top__content {
+  flex: 65%;
+  color: #81afdd;
+  font-size: 14px;
+}
+
+.what_is_chatgpt_section .what_is_chatgpt_section__middle {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+}
+
+.what_is_chatgpt_section .what_is_chatgpt_section__middle .middle__header {
+  width: 500px;
+}
+
+.what_is_chatgpt_section .what_is_chatgpt_section__middle a {
+  color: #ff8a71;
+  font-size: 16px;
+  border-bottom: 1px solid transparent;
+}
+
+.what_is_chatgpt_section .what_is_chatgpt_section__middle a:hover {
+  border-bottom: 1px solid #ff8a71;
+  transition: all 0.3s ease;
+  -webkit-transition: all 0.3s ease;
+  -moz-transition: all 0.3s ease;
+  -ms-transition: all 0.3s ease;
+  -o-transition: all 0.3s ease;
+}
+
+.what_is_chatgpt_section .what_is_chatgpt_section__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  column-gap: 2rem;
+}
+
+.what_is_chatgpt_section .what_is_chatgpt_section__bottom .bottom__container {
+  display: flex;
+  flex-direction: column;
+  row-gap: 2rem;
+}
+
+.what_is_chatgpt_section
+  .what_is_chatgpt_section__bottom
+  .bottom__container
+  .container__content {
+  color: #81afdd;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Будущее наступило */
+
+.future_here {
+  display: flex;
+  column-gap: 6rem;
+  margin: 6rem 0 2rem;
+}
+
+.future_here .future_here__left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  row-gap: 2rem;
+  flex: 2;
+}
+
+/* .future_here .future_here__left .left__header {
+} */
+
+.future_here .future_here__left .left__cta {
+  color: #f49867;
+  border-bottom: 1px solid transparent;
+}
+
+.future_here .future_here__left a:hover {
+  border-bottom: 1px solid #f49867;
+  transition: all 0.3s ease;
+  -webkit-transition: all 0.3s ease;
+  -moz-transition: all 0.3s ease;
+  -ms-transition: all 0.3s ease;
+  -o-transition: all 0.3s ease;
+}
+
+.future_here .future_here__right {
+  flex: 3;
+  display: flex;
+  flex-direction: column;
+  row-gap: 3rem;
+}
+
+.future_here .future_here__right .right__container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.future_here .future_here__right .right__container .container__header {
+  width: 35%;
+}
+
+.future_here .future_here__right .right__container .container__content {
+  width: 55%;
+  color: #81afdd;
+}
+
+/* Превосходя все ожидания */
+
+.exceed_all_expectations {
+  display: flex;
+  align-items: flex-end;
+  column-gap: 3rem;
+  margin: 4rem 0 6rem;
+}
+
+.exceed_all_expectations .exceed_all_expectations__left {
+  height: 100%;
+}
+
+.exceed_all_expectations .exceed_all_expectations__left img {
+  width: 100%;
+}
+
+.exceed_all_expectations .exceed_all_expectations__right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  row-gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.exceed_all_expectations .exceed_all_expectations__right .right__subtitle {
+  color: #81afdd;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.exceed_all_expectations .exceed_all_expectations__right .header__content {
+  color: #81afdd;
+  line-height: 1.8;
+}
+
+.exceed_all_expectations .exceed_all_expectations__right .right__cta {
+  color: #f49867;
+  border-bottom: 1px solid transparent;
+  margin-top: 1rem;
+}
+
+.exceed_all_expectations .exceed_all_expectations__right a:hover {
+  border-bottom: 1px solid #f49867;
+}
+
+/* Баннер начать*/
+
+.cta_section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  column-gap: 2rem;
+  margin: 6rem 0;
+  padding: 3rem 3rem;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #ae67fa 2%, #f49867 103%);
+}
+
+.cta_section .cta_section__left {
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+}
+
+.cta_section .cta_section__left .left__subtitle {
+  color: #0e0e0e;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.cta_section .cta_section__left .left__header {
+  color: #000000;
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.5;
+}
+
+.cta_section .cta_section__button .cta_btn {
+  background-color: #000000;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+  padding: 1rem 3rem;
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+}
+
+.cta_section .cta_section__button .cta_btn:hover {
+  opacity: 0.85;
+}
+
+
+/* Блог */
+
+.blog_section {
+  display: flex;
+  flex-direction: column;
+  row-gap: 7rem;
+  margin: 6rem 0;
+}
+
+.blog_section .blog_header {
+  font-size: 4rem;
+  font-weight: 800;
+  line-height: 75px;
+}
+
+.blog_section .blog__container {
+  display: flex;
+  column-gap: 3rem;
+}
+
+.blog_section .blog__container .blog__left {
+  flex-basis: 37%;
+  display: flex;
+  flex-direction: column;
+}
+
+.blog_section .blog__container .blog__right {
+  flex-basis: 63%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+}
+
+.blog_section .blog__container .blog__right .blog__card {
+  display: flex;
+  flex-direction: column;
+  flex-basis: 45%;
+  flex-grow: 1;
+}
+
+.blog_section .blog__left img,
+.blog_section .blog__card img {
+  width: 100%;
+  display: block;
+}
+
+.blog_section .card__content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  background-color: #042c54;
+  padding: 1rem;
+}
+
+.blog_section .card__date {
+  font-family: "ManropeLight", sans-serif;
+  font-size: 12px;
+  font-weight: 300;
+  line-height: 35px;
+}
+
+.blog_section .card__header {
+  flex: 1;
+  font-size: 19px;
+  line-height: 1.4;
+  margin-bottom: 2rem;
+}
+
+.blog_section .blog__left .card__header {
+  font-size: 25px;
+}
+
+.blog_section .card__link {
+  font-family: "ManropeLight", sans-serif;
+  align-self: flex-start;
+  font-size: 12px;
+  border-bottom: 1px solid transparent;
+}
+
+.blog_section a.card__link:hover {
+  border-bottom: 1px solid #ffffff;
+}
+
+/* Футер */
+
+.footer {
+  background-color: #031b34;
+  margin-top: 6rem;
+}
+
+.footer .footer__container {
+  padding: 9rem 0;
+  max-width: 1169px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.footer .footer__container .footer__header {
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.footer .footer__container .footer__cta {
+  font-family: "ManropeLight", sans-serif;
+  font-size: 18px;
+  padding: 1rem 3rem;
+  border: 1px solid #ffffff;
+  margin-bottom: 8rem;
+}
+
+.footer .footer__container .footer__cta:hover {
+  background-color: #ffffff;
+  color: #031b34;
+}
+
+.footer .footer__container .footer__links {
+  color: #ffffff;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  column-gap: 3rem;
+}
+
+.footer .footer__container .footer__links .links__logo {
+  flex: 1.8;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  row-gap: 2rem;
+}
+
+.footer .footer__container .footer__links .links__logo .logo__address {
+  color: #ffffff;
+  font-size: 12px;
+  line-height: 1.6;
+  font-weight: 200;
+}
+
+.footer .footer__container .footer__links .links__column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  row-gap: 2rem;
+}
+
+.footer .footer__container .footer__links .links__column .column__header {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.footer .footer__container .footer__links .links__column .column__item {
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.footer .footer__container .footer__links .links__column a.column__item:hover {
+  color: #f49867;
+}
+
+.footer .footer__copyright {
+  font-family: "ManropeLight", sans-serif;
+  background-color: #040C18;
+  font-size: 12px;
+  text-align: center;
+}
+
+/* Медиа запросы для адаптива */
+
+@media screen and (max-width: 1024px) {
+  .header {
+    flex-direction: column;
+  }
+}
