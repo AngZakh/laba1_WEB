@@ -133,6 +133,10 @@ p {
   padding: 1rem 0;
 }
 
+address {
+  font-style: normal;
+}
+
 /* Стили для Шапки */
 
 .header {
@@ -598,6 +602,10 @@ p {
   font-weight: 200;
 }
 
+.footer .footer__container .footer__links .links__logo address.logo__address {
+  max-width: 200px;
+}
+
 .footer .footer__container .footer__links .links__column {
   flex: 1;
   display: flex;
@@ -618,6 +626,10 @@ p {
 
 .footer .footer__container .footer__links .links__column a.column__item:hover {
   color: #f49867;
+}
+
+.footer .footer__container .footer__links .links__column address.column__item {
+  max-width: 140px;
 }
 
 .footer .footer__copyright {
